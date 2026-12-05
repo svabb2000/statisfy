@@ -114,5 +114,6 @@ Conținutul acestui repository (texte și imagini) este publicat pentru prezenta
 - **Oglindă Gitea:** [gitea.com/statisfy/statisfy](https://gitea.com/statisfy/statisfy)
 - **Eșantion de date (Hugging Face):** [huggingface.co/datasets/svabb2000/statisfy-ranking-sample](https://huggingface.co/datasets/svabb2000/statisfy-ranking-sample)
 - **Client PHP (open source):** [packagist.org/packages/statisfy/client](https://packagist.org/packages/statisfy/client) · [cod pe GitHub](https://github.com/svabb2000/statisfy-php)
+- **Client JavaScript (open source):** [github.com/svabb2000/statisfy-js](https://github.com/svabb2000/statisfy-js)
 
 Aceste repository-uri conțin doar material de prezentare și exemplul de cod; aplicația Statisfy nu este open source.
