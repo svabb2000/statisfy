@@ -99,3 +99,17 @@ Aici vei găsi:
 ## Licență
 
 Conținutul acestui repository (texte și imagini) este publicat pentru prezentare. Toate drepturile rezervate. Vezi [LICENSE](LICENSE).
+
+## Resurse oficiale
+
+- **Platformă:** [statisfy.ro](https://statisfy.ro)
+- **Top:** [statisfy.ro/top](https://statisfy.ro/top)
+- **Documentație:** [statisfy.ro/documentatie](https://statisfy.ro/documentatie)
+- **Metodologie:** [statisfy.ro/metodologie](https://statisfy.ro/metodologie)
+- **Status:** [statisfy.ro/status](https://statisfy.ro/status)
+- **Oglindă GitHub:** [github.com/svabb2000/statisfy](https://github.com/svabb2000/statisfy)
+- **Oglindă GitLab:** [gitlab.com/svabb2000/statisfy](https://gitlab.com/svabb2000/statisfy)
+- **Oglindă Bitbucket:** [bitbucket.org/statisfy-ro/statisfy](https://bitbucket.org/statisfy-ro/statisfy)
+- **Eșantion de date (Hugging Face):** [huggingface.co/datasets/svabb2000/statisfy-ranking-sample](https://huggingface.co/datasets/svabb2000/statisfy-ranking-sample)
+
+Aceste repository-uri conțin doar material de prezentare și exemplul de cod; aplicația Statisfy nu este open source.
