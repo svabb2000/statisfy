@@ -110,6 +110,8 @@ Conținutul acestui repository (texte și imagini) este publicat pentru prezenta
 - **Oglindă GitHub:** [github.com/svabb2000/statisfy](https://github.com/svabb2000/statisfy)
 - **Oglindă GitLab:** [gitlab.com/svabb2000/statisfy](https://gitlab.com/svabb2000/statisfy)
 - **Oglindă Bitbucket:** [bitbucket.org/statisfy-ro/statisfy](https://bitbucket.org/statisfy-ro/statisfy)
+- **Oglindă Codeberg:** [codeberg.org/svabb2000/statisfy](https://codeberg.org/svabb2000/statisfy)
+- **Oglindă Gitea:** [gitea.com/statisfy/statisfy](https://gitea.com/statisfy/statisfy)
 - **Eșantion de date (Hugging Face):** [huggingface.co/datasets/svabb2000/statisfy-ranking-sample](https://huggingface.co/datasets/svabb2000/statisfy-ranking-sample)
 
 Aceste repository-uri conțin doar material de prezentare și exemplul de cod; aplicația Statisfy nu este open source.
